@@ -5,10 +5,10 @@ Discussie punten
 * stage-1 babel preset
 
 * indenting
-  4 spaties
+  - 4 spaties
 
 * `"` of `'`
- `'`
+  - `'`
 
 * Style in *.vue file
   - Nee, losse scss bestanden
