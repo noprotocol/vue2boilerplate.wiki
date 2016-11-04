@@ -1,8 +1,14 @@
 Discussie punten
 
-* devDependencies vs dependencies (`yarn add --dev`)
-* stage-1 babel preset?
-* 2 of 4 spaties
+* devDependencies vs dependencies (`yarn add --dev`), wanneer en waarom
+
+* stage-1 babel preset
+
+* indenting
+  4 spaties
+
+* `"` of `'`
+ `'`
 
 * Style in *.vue file
   - Nee, losse scss bestanden
