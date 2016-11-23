@@ -18,3 +18,5 @@ Discussie punten
 
 * 1 sass entry point of bij elk component
  - import bij elk component
+
+* Voorbeeld project / docs? Bv. geen ".scss" in common.js includen, maar wel ten minste 1, oid ivm webpack optimalizatie.
